@@ -29,7 +29,7 @@ function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-20">
         <a href="#" className="text-base font-bold tracking-tight" style={{ color: "#f0f0f5" }}>
-          cod<span style={{ color: "#a78bfa" }}>Room</span>
+          codex<span style={{ color: "#a78bfa" }}>io</span>
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -517,7 +517,7 @@ export default function Home() {
         <footer style={{ borderTop: "1px solid rgba(255,255,255,0.07)" }}>
           <div className="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <span className="font-bold text-sm" style={{ color: "#f0f0f5" }}>
-              cod<span style={{ color: "#a78bfa" }}>Room</span>
+              codex<span style={{ color: "#a78bfa" }}>io</span>
             </span>
             <div className="flex items-center gap-6">
               {[["Platform", "#platform"], ["Features", "#features"], ["How it works", "#workflow"]].map(([l, h]) => (

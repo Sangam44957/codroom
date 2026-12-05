@@ -107,7 +107,7 @@ export default function InterviewWindow() {
               <div className="w-3 h-3 rounded-full" style={{ background: "rgba(40,200,64,0.8)"  }} />
             </div>
             <span className="text-xs font-medium" style={{ color: "rgba(255,255,255,0.4)", fontFamily: "var(--font-mono, monospace)" }}>
-              codRoom — Interview Session
+              codexio — Interview Session
             </span>
           </div>
           <div className="flex items-center gap-3">
