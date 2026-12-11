@@ -35,7 +35,7 @@ export default function Navbar({ user }) {
             <div className="w-7 h-7 rounded-[var(--radius-sm)] flex items-center justify-center text-xs font-black text-white group-hover:scale-110 transition-transform shadow-lg shadow-violet-500/25"
               style={{ background: "var(--accent-gradient)" }}
             >C</div>
-            <span className="text-base font-bold text-white tracking-tight font-[family-name:var(--font-display)]">CodRoom</span>
+            <span className="text-base font-bold text-white tracking-tight font-[family-name:var(--font-display)]">Codexio</span>
           </Link>
           {user && (
             <div className="flex items-center gap-1">

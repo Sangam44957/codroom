@@ -5,7 +5,7 @@ import { X, ChevronRight, ChevronLeft } from "lucide-react";
 
 const TOUR_STEPS = [
   {
-    title: "Welcome to CodRoom 👋",
+    title: "Welcome to Codexio 👋",
     description:
       "This quick tour will show you the key areas of the interview room. You can skip at any time.",
     target: null,

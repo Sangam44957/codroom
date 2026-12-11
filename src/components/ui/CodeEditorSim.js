@@ -54,7 +54,7 @@ const SEGMENTS = [
 ];
 
 const OUTPUT_LINES = [
-  { text: "$ codroom run solution.ts", color: "#6A9955" },
+  { text: "$ codexio run solution.ts", color: "#6A9955" },
   { text: "Compiling TypeScript...", color: "#9CDCFE" },
   { text: "Running tests...", color: "#9CDCFE" },
   { text: "", color: "#D4D4D4" },

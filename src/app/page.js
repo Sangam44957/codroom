@@ -29,7 +29,7 @@ function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-20">
         <a href="#" className="text-base font-bold tracking-tight" style={{ color: "#f0f0f5" }}>
-          codex<span style={{ color: "#a78bfa" }}>io</span>
+          Codex<span style={{ color: "#a78bfa" }}>io</span>
         </a>
 
         <div className="hidden md:flex items-center gap-8">

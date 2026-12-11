@@ -202,7 +202,7 @@ export default function ResetPasswordPage() {
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center gap-2.5 group">
             <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-violet-500 to-cyan-500 flex items-center justify-center text-lg font-black text-white group-hover:scale-110 transition-transform">C</div>
-            <span className="text-3xl font-black text-white tracking-tight">CodRoom</span>
+            <span className="text-3xl font-black text-white tracking-tight">Codexio</span>
           </Link>
         </div>
         <Suspense fallback={<div className="bg-white/[0.03] border border-white/[0.07] rounded-2xl p-8 text-slate-500 text-center text-sm">Loading…</div>}>

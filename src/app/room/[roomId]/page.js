@@ -629,12 +629,12 @@ export default function RoomPage() {
               className="flex items-center gap-1.5 text-slate-500 hover:text-white transition-colors flex-shrink-0 text-sm font-bold"
             >
               <LayoutPanelLeft size={15} />
-              <span className="hidden sm:inline">CodRoom</span>
+              <span className="hidden sm:inline">Codexio</span>
             </button>
           ) : (
             <a href="/dashboard" className="flex items-center gap-1.5 text-slate-500 hover:text-white transition-colors flex-shrink-0 text-sm font-bold">
               <LayoutPanelLeft size={15} />
-              <span className="hidden sm:inline">CodRoom</span>
+              <span className="hidden sm:inline">Codexio</span>
             </a>
           )}
           <span className="text-white/10">|</span>

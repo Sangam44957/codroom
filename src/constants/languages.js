@@ -5,7 +5,7 @@ export const LANGUAGES = {
     ext: "js",
     dockerImage: "codroom-node",
     dockerCmd: (filename) => ["node", filename],
-    defaultCode: `// Welcome to CodRoom\n\nfunction solution() {\n  \n}\n`
+    defaultCode: `// Welcome to Codexio\n\nfunction solution() {\n  \n}\n`
   },
   typescript: {
     id: "typescript",
@@ -13,7 +13,7 @@ export const LANGUAGES = {
     ext: "ts",
     dockerImage: "codroom-ts",
     dockerCmd: (filename) => ["tsx", "/sandbox/" + filename],
-    defaultCode: `// Welcome to CodRoom\n\nfunction solution(): void {\n  \n}\n`
+    defaultCode: `// Welcome to Codexio\n\nfunction solution(): void {\n  \n}\n`
   },
   python: {
     id: "python",
@@ -21,7 +21,7 @@ export const LANGUAGES = {
     ext: "py",
     dockerImage: "codroom-python",
     dockerCmd: (filename) => ["python", filename],
-    defaultCode: `# Welcome to CodRoom\n\ndef solution():\n    pass\n`
+    defaultCode: `# Welcome to Codexio\n\ndef solution():\n    pass\n`
   },
   java: {
     id: "java",
@@ -29,7 +29,7 @@ export const LANGUAGES = {
     ext: "java",
     dockerImage: "codroom-java",
     dockerCmd: (filename) => ["sh", "-c", `javac ${filename} && java ${filename.replace('.java', '')}`],
-    defaultCode: `// Welcome to CodRoom\n\npublic class Solution {\n    public static void main(String[] args) {\n        \n    }\n}\n`
+    defaultCode: `// Welcome to Codexio\n\npublic class Solution {\n    public static void main(String[] args) {\n        \n    }\n}\n`
   },
   cpp: {
     id: "cpp",
@@ -37,7 +37,7 @@ export const LANGUAGES = {
     ext: "cpp",
     dockerImage: "codroom-cpp",
     dockerCmd: (filename) => ["sh", "-c", `g++ -o /tmp/a.out ${filename} && /tmp/a.out`],
-    defaultCode: `// Welcome to CodRoom\n\n#include <iostream>\nusing namespace std;\n\nint main() {\n    \n    return 0;\n}\n`
+    defaultCode: `// Welcome to Codexio\n\n#include <iostream>\nusing namespace std;\n\nint main() {\n    \n    return 0;\n}\n`
   },
   c: {
     id: "c",
@@ -45,7 +45,7 @@ export const LANGUAGES = {
     ext: "c",
     dockerImage: "codroom-cpp",
     dockerCmd: (filename) => ["sh", "-c", `gcc -o /tmp/a.out ${filename} && /tmp/a.out`],
-    defaultCode: `// Welcome to CodRoom\n\n#include <stdio.h>\n\nint main() {\n    \n    return 0;\n}\n`
+    defaultCode: `// Welcome to Codexio\n\n#include <stdio.h>\n\nint main() {\n    \n    return 0;\n}\n`
   },
   go: {
     id: "go",
@@ -53,7 +53,7 @@ export const LANGUAGES = {
     ext: "go",
     dockerImage: "codroom-go",
     dockerCmd: (filename) => ["go", "run", filename],
-    defaultCode: `// Welcome to CodRoom\n\npackage main\n\nimport "fmt"\n\nfunc main() {\n    fmt.Println("Hello")\n}\n`
+    defaultCode: `// Welcome to Codexio\n\npackage main\n\nimport "fmt"\n\nfunc main() {\n    fmt.Println("Hello")\n}\n`
   },
   rust: {
     id: "rust",
@@ -61,7 +61,7 @@ export const LANGUAGES = {
     ext: "rs",
     dockerImage: "codroom-rust",
     dockerCmd: (filename) => ["sh", "-c", `rustc ${filename} -o /tmp/a.out && /tmp/a.out`],
-    defaultCode: `// Welcome to CodRoom\n\nfn main() {\n    \n}\n`
+    defaultCode: `// Welcome to Codexio\n\nfn main() {\n    \n}\n`
   }
 };
 

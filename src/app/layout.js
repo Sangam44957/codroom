@@ -8,7 +8,7 @@ const syne = Syne({ subsets: ["latin"], variable: "--font-display", weight: ["70
 const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", weight: ["400", "500", "600"] });
 
 export const metadata = {
-  title: "codexio",
+  title: "Codexio",
   description: "Technical interviews, powered by AI",
 };
 
