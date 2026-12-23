@@ -62,7 +62,7 @@
           "^@/(.*)$": "<rootDir>/src/$1"
         },
         "transform": {
-          "^.+\\.(js|jsx)$": ["babel-jest", {"configFile": "./babel.config.test.js"}]
+          "^.+\\.(js|jsx)$": ["babel-jest", {          "configFile": "./babel.config.test.cjs"}]
         },
         "transformIgnorePatterns": [
           "node_modules/(?!(jose|next|@babel/runtime)/)"
@@ -84,7 +84,7 @@
           "**/__tests__/socket.integration.test.js"
         ],
         "transform": {
-          "^.+\\.(js|jsx)$": ["babel-jest", {"configFile": "./babel.config.test.js"}]
+          "^.+\\.(js|jsx)$": ["babel-jest", {          "configFile": "./babel.config.test.cjs"}]
         },
         "transformIgnorePatterns": [
           "node_modules/(?!(jose)/)"
@@ -100,7 +100,7 @@
           "**/__tests__/executor.test.js"
         ],
         "transform": {
-          "^.+\\.(js|jsx)$": ["babel-jest", {"configFile": "./babel.config.test.js"}]
+          "^.+\\.(js|jsx)$": ["babel-jest", {"configFile": "./babel.config.test.cjs"}]
         },
         "transformIgnorePatterns": [
           "node_modules/"

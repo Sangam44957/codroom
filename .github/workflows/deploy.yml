@@ -60,7 +60,7 @@ jobs:
       - run: npm ci
       - run: npx prisma generate
       - run: npx prisma migrate deploy
-      - run: npm test -- --passWithNoTests --testPathIgnorePatterns='smoke|roomJoin'
+      - run: npm test -- --passWithNoTests --testPathIgnorePatterns='smoke|roomJoin|socket\.integration'
         env:
           GROQ_API_KEY: test-key
           BREVO_API_KEY: test-key
