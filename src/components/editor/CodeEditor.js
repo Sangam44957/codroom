@@ -5,13 +5,13 @@ import Editor from "@monaco-editor/react";
 import { ChevronDown, Plus, X } from "lucide-react";
 
 const LANGUAGE_CONFIG = {
-  javascript: { label: "JavaScript", ext: "js",   defaultCode: `// Welcome to Codexio\n\nfunction solution() {\n  \n}\n` },
-  typescript: { label: "TypeScript", ext: "ts",   defaultCode: `// Welcome to Codexio\n\nfunction solution(): void {\n  \n}\n` },
-  python:     { label: "Python", ext: "py",   defaultCode: `# Welcome to Codexio\n\ndef solution():\n    pass\n` },
-  java:       { label: "Java", ext: "java", defaultCode: `// Welcome to Codexio\n\npublic class Solution {\n    public static void main(String[] args) {\n        \n    }\n}\n` },
-  cpp:        { label: "C++", ext: "cpp",  defaultCode: `// Welcome to Codexio\n\n#include <iostream>\nusing namespace std;\n\nint main() {\n    \n    return 0;\n}\n` },
-  go:         { label: "Go", ext: "go",   defaultCode: `// Welcome to Codexio\n\npackage main\n\nimport "fmt"\n\nfunc main() {\n    fmt.Println("Hello")\n}\n` },
-  rust:       { label: "Rust", ext: "rs",  defaultCode: `// Welcome to Codexio\n\nfn main() {\n    \n}\n` },
+  javascript: { label: "JavaScript", ext: "js",   defaultCode: `// Welcome to Codroom\n\nfunction solution() {\n  \n}\n` },
+  typescript: { label: "TypeScript", ext: "ts",   defaultCode: `// Welcome to Codroom\n\nfunction solution(): void {\n  \n}\n` },
+  python:     { label: "Python", ext: "py",   defaultCode: `# Welcome to Codroom\n\ndef solution():\n    pass\n` },
+  java:       { label: "Java", ext: "java", defaultCode: `// Welcome to Codroom\n\npublic class Solution {\n    public static void main(String[] args) {\n        \n    }\n}\n` },
+  cpp:        { label: "C++", ext: "cpp",  defaultCode: `// Welcome to Codroom\n\n#include <iostream>\nusing namespace std;\n\nint main() {\n    \n    return 0;\n}\n` },
+  go:         { label: "Go", ext: "go",   defaultCode: `// Welcome to Codroom\n\npackage main\n\nimport "fmt"\n\nfunc main() {\n    fmt.Println("Hello")\n}\n` },
+  rust:       { label: "Rust", ext: "rs",  defaultCode: `// Welcome to Codroom\n\nfn main() {\n    \n}\n` },
 };
 
 const LANG_COLORS = {
